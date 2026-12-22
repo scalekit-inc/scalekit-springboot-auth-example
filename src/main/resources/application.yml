@@ -2,7 +2,7 @@ server:
   port: 8080
 
 scalekit:
-  env-url: ${SCALEKIT_ENV_URL:https://your-env.scalekit.com}
+  env-url: ${SCALEKIT_ENVIRONMENT_URL:https://your-env.scalekit.com}
   client-id: ${SCALEKIT_CLIENT_ID:YOUR_CLIENT_ID}
   client-secret: ${SCALEKIT_CLIENT_SECRET:YOUR_CLIENT_SECRET}
   redirect-uri: ${SCALEKIT_REDIRECT_URI:http://localhost:8080/login/oauth2/code/scalekit}
